@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #eef7ff, #f8fcff);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00a8ff;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #00a8ff;
+    color: white;
+}
+
+/* SEARCH */
+.search {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.search input {
+    width: 600px;
+    padding: 15px 20px;
+    border-radius: 50px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    outline: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #333;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: gray;
+}
+
+/* CARDS */
+.container {
+    width: 85%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: gray;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+.action {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.action button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+}
+
+.book:hover {
+    opacity: 0.8;
+}
+
+.fav {
+    background: #f1f1f1;
+}
+
+.fav:hover {
+    background: #00a8ff;
+    color: white;
+}
+
+/* BUTTONS SECTION */
+.buttons {
+    text-align: center;
+    margin: 40px;
+}
+
+.buttons button {
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #00a8ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: #0072ff;
+}
